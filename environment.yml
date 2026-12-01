@@ -1,0 +1,40 @@
+# Conda environment for the DRW melt characterization scripts.
+#
+# Create it on CHPC:
+#     mamba env create -f environment.yml      # or: conda env create -f ...
+#     conda activate drw
+#
+# Then check it worked:
+#     python test_meltmetrics.py
+#
+name: drw
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+
+  # --- core ---
+  - numpy
+  - pandas
+  - scipy
+
+  # --- gridded data / zarr ---
+  - xarray
+  - zarr
+  - dask
+  - netcdf4
+
+  # --- geospatial ---
+  - geopandas
+  - shapely
+  - pyproj
+  - rioxarray
+  - rasterio
+
+  # --- USGS streamflow + catchment delineation ---
+  - dataretrieval
+  - pynhd
+
+  # --- plotting / notebooks ---
+  - matplotlib
+  - jupyterlab

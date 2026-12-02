@@ -3,6 +3,16 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+#unwanted data
+.csv
+.zarr
+.ipynbcheckpoints
+
+#No plot artifacts
+.png
+.pdf
+.jpeg
+
 # C extensions
 *.so
 
